@@ -1,10 +1,10 @@
 # delta-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Binary delta codec: Rabin rolling-hash copy/insert opcodes, prefix/suffix fast-path, binary-safe. Extracted from Suture.. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [delta-kit](https://docs.rs/delta-kit): v?, 
+- [delta-kit](https://docs.rs/delta-kit): v0.2.2, Binary delta codec: Rabin rolling-hash copy/insert opcodes, prefix/suffix fast-path, binary-safe. Extracted from Suture.
 
 ## Docs
 
